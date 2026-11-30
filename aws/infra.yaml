@@ -23,7 +23,7 @@ Parameters:
   LlmProvider:
     Type: String
     Default: openai
-    AllowedValues: [openai, gemini, claude, deepseek, openrouter]
+    AllowedValues: [openai, gemini, claude, deepseek, deepinfra, openrouter]
   LlmModel:
     Type: String
     Default: gpt-4.1-mini

@@ -13,6 +13,7 @@ DEFAULT_MODELS = {
     "gemini": "gemini-3.1-flash-lite",
     "claude": "claude-haiku-5-5",
     "deepseek": "deepseek-flash",
+    "deepinfra": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "openrouter": "openai/gpt-4.1-mini",
 }
 SETTINGS = ("LLM_PROVIDER", "LLM_MODEL", "LLM_API_KEY", "OPENROUTER_KEY", "OPENROUTER_MODEL")

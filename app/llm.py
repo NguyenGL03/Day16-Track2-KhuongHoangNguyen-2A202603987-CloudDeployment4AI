@@ -26,4 +26,11 @@ def build_model(provider: str, model: str, key: str):
             timeout=12,
             extra_body={"thinking": {"type": "disabled"}},
         )
+    if provider == "deepinfra":
+        return ChatOpenAI(
+            **options,
+            base_url="https://api.deepinfra.com/v1/openai",
+            timeout=12,
+            use_responses_api=False,
+        )
     return ChatOpenAI(**options, timeout=12)

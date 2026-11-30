@@ -30,8 +30,8 @@ variable "llm_provider" {
   default     = "openai"
 
   validation {
-    condition     = contains(["openai", "gemini", "claude", "deepseek", "openrouter"], var.llm_provider)
-    error_message = "Choose openai, gemini, claude, deepseek, or openrouter."
+    condition     = contains(["openai", "gemini", "claude", "deepseek", "deepinfra", "openrouter"], var.llm_provider)
+    error_message = "Choose openai, gemini, claude, deepseek, deepinfra, or openrouter."
   }
 }
 

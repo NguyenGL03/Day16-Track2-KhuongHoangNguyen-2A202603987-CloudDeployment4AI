@@ -23,6 +23,7 @@ LLM_API_KEY=
 | `gemini` | `gemini-3.1-flash-lite` | Google AI Studio / Gemini API |
 | `claude` | `claude-haiku-5-5` | Anthropic Claude API |
 | `deepseek` | `deepseek-flash` | DeepSeek API |
+| `deepinfra` | `deepseek-ai/DeepSeek-V4.1-Flash-1017` | DeepInfra API |
 | `openrouter` | `openai/gpt-4.1-mini` | OpenRouter, dùng được cho lượt test |
 
 Kiểm tra lựa chọn và sự có mặt của key mà không đưa giá trị key ra terminal.
@@ -42,4 +43,4 @@ Nếu chọn triển khai bằng CLI, theo các bước lấy quyền và đặt
 
 [Hướng dẫn Console và xác thực CLI có ảnh](output/pdf/day16-cloud-console-cli.pdf)
 
-Tài liệu model [OpenAI](https://platform.openai.com/docs/models/gpt-4.1-mini) · [Gemini](https://ai.google.dev/gemini-api/docs/models) · [Claude](https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions) · [DeepSeek](https://api-docs.deepseek.com/guides/tool_calls/) · [OpenRouter](https://openrouter.ai/models).
+Tài liệu model [OpenAI](https://platform.openai.com/docs/models/gpt-4.1-mini) · [Gemini](https://ai.google.dev/gemini-api/docs/models) · [Claude](https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions) · [DeepSeek](https://api-docs.deepseek.com/guides/tool_calls/) · [DeepInfra](https://deepinfra.com/deepseek-ai/DeepSeek-V4.1-Flash-1017/api) · [OpenRouter](https://openrouter.ai/models).
